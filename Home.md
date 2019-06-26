@@ -13,8 +13,8 @@ xLog solves this problem!
 xLog implements a simple VTS/xTerm code interpreter which means it will automatically ensure log lines are correctly colored in a windows console if they contain Linux terminal color codes.   
 
 ## Console Widgets
-If you are developing for a **Linux server** environment you will be working with the Console a LOT.
-It can take time and effort to make things look nice.   
-xLog makes this with the introduction of ConsoleWidgets, which allow for a wide range of console text manipulation.
+If you are developing for a **Linux server** environment you will be working with the Console a LOT.   
+It can take time and effort to make things look nice, xLog makes this easy with the introduction of ConsoleWidgets.   
+ConsoleWidgets allow for a wide range of console text manipulation.   
 A console widget can be anything from an updating countdown or progress bar to prompting for type specific user input, like an enum value name or one from a set of a few options specified, rejecting any invalid input and automatically prompting the user again.
 
