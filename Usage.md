@@ -13,17 +13,17 @@ This will cause the logger to *append* output to a file named by the current dat
 
 keep in mind when specifying your logfile name xLog will automatically append its logfile extension to the end of it.
 To specify your own file you can tell xLog to *overwrite* the file using:
-```
+```csharp
 xLogEngine.Begin("myfilename");
 ```
 
 or *append* to the file using:
-```
+```csharp
 xLogEngine.Resume("myfilename");
 ```
 
 It is also possible to start the logger without using a file, to output to the console only:
-```
+```csharp
 xLogEngine.Start();
 ```
 
@@ -31,7 +31,7 @@ xLogEngine.Start();
 Now that xLog is running you can start outputting log lines!
 Outputting log lines is done using a logger object (interface **ILogger**).
 To get logger object use **LogFactory.GetLogger()** like so:
-```
+```csharp
 LogFactory.GetLogger("main");
 ```
 Notice that the GetLogger function accepts 2 parameters, The first parameter specifies the *Source* of output.
