@@ -7,6 +7,8 @@ When starting the logger it needs to know what file to output to and whether to 
 
 You can initialize the logger using all of its default settings like so:
 ```csharp
+xLogEngine.Settings.OutputLevel = (DEBUGGING ? ELogLevel.Debug : ELogLevel.Info);
+xLogEngine.Settings.LoggingLevel = (DEBUGGING ? ELogLevel.Debug : ELogLevel.Info);
 xLogEngine.Begin();
 ```
 This will cause the logger to *append* output to a file named by the current date.
