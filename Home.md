@@ -5,14 +5,14 @@ Some of xLogs features include:
 * Automatic logfile rollover upon date changes
 * Easy type-restricted console input
 
-#Multi-threaded   
+## Multi-threaded   
 Programs are becoming increasingly multi-threaded and managing logs has become more complex due to race conditions, two lines of text from separate threads can print at the same time and overlap each other.
 xLog solves this problem!   
 
-#VTS/xTerm Support   
+## VTS/xTerm Support   
 xLog implements a simple VTS/xTerm code interpreter which means it will automatically ensure log lines are correctly colored in a windows console if they contain Linux terminal color codes.   
 
-#Console Widgets
+## Console Widgets
 If you are developing for a **Linux server** environment you will be working with the Console a LOT.
 It can take time and effort to make things look nice.   
 xLog makes this with the introduction of ConsoleWidgets, which allow for a wide range of console text manipulation.
