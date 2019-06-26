@@ -6,7 +6,7 @@ All log files will be given the extension *.log*(can be changed in the settings)
 When starting the logger it needs to know what file to output to and whether to overwrite or append it.
 
 You can initialize the logger using all of its default settings like so:
-```
+```csharp
 xLogEngine.Begin();
 ```
 This will cause the logger to *append* output to a file named by the current date.
